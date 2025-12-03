@@ -1,0 +1,274 @@
+@media (max-width: 1024px) {
+    .container.banner {
+        .row {
+            .col-content {
+                color: var();
+            }
+        }
+    }
+
+    .section-skills {
+        .section-frontend {
+            .container.frontend {
+                .row-content {
+                    .col-12 {
+                        grid-template-columns: 1fr;
+
+                        .col-image {
+                            display: none;
+                        }
+                    }
+                }
+            }
+        }
+
+        .section-backend {
+            .container.backend {
+                .row-content {
+                    .col-12 {
+                        grid-template-columns: 1fr;
+
+                        .col-image {
+                            display: none;
+                        }
+                    }
+                }
+            }
+        }
+
+        .section-design {
+            .container.design {
+                .row-content {
+                    .col-12 {
+                        grid-template-columns: 1fr;
+
+                        .col-image {
+                            display: none;
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    .projects {
+        .container {
+            .projects-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    }
+
+    .certificates {
+        .container {
+            .certificates-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    }
+
+    .project-detail {
+        .project-detail-banner {
+            .container.banner {
+                .row-image { 
+                    .project-image {
+                        height: 450px;
+                    }
+                }
+            }
+        }
+
+        .project-detail-information {
+            .container {
+                .row-description {
+                    // display: flex;
+                    grid-template-columns: 1fr;
+                }
+
+                .row-list-images {
+                    .project-images-list {
+                        grid-template-columns: 1fr;
+                        padding: 0;
+                    }
+                }
+            }
+        }
+    }
+}
+
+@media (max-width: 768px) {
+    .container.banner {
+        .row {
+            grid-template-columns: 1fr;
+        }
+    }
+
+    .section-skills {
+        .section-frontend {
+            .container.frontend {
+                .row-content {
+                    .col-12 {
+                        .col-content {
+                            padding: 15px;
+                        }
+                    }
+                }
+            }
+        }
+
+        .section-backend {
+            .container.backend {
+                .row-content {
+                    .col-12 {
+                        .col-content {
+                            padding: 15px;
+                        }
+                    }
+                }
+            }
+        }
+
+        .section-design {
+            .container.design {
+                .row-content {
+                    .col-12 {
+                        .col-content {
+                            padding: 15px;
+                        }
+                    }
+                }
+            }
+        }
+    }
+    
+    .project-detail {
+        .project-detail-banner {
+            .container.banner {
+                .row-image { 
+                    .project-image {
+                        height: 100%;
+                    }
+                }
+            }
+        }
+
+        .project-detail-information {
+            .container {
+                .row-description {
+                    .col-description {
+                        p {
+                            margin: 20px 0 0 0;
+                        }
+                    }
+
+                    .col-technologies {
+                        margin: 20px 0 0 0;
+                    }
+                }
+            }
+        }
+    }
+
+    .about {
+        .container {
+            .content-section {
+                grid-template-columns: 1fr;
+            }
+        }
+    }
+}
+
+@media (max-width: 480px) {
+    .section-skills {
+        .section-frontend {
+            .container.frontend {
+                .row-content {
+                    .col-12 {
+                        .col-content {
+                            padding: 15px;
+
+                            ul {
+                                li {
+                                    p {
+                                        width: 125px;
+                                        font-size: 15px;
+                                    }
+                                }
+                            }
+                        }
+
+                        .col-image {
+                            img {
+                                width: 25%;
+                            }
+                        }
+                    }
+                }
+            }
+        }
+
+        .section-backend {
+            .container.backend {
+                .row-content {
+                    .col-12 {
+                        .col-content {
+                            padding: 15px;
+
+                            ul {
+                                li {
+                                    p {
+                                        width: 125px;
+                                        font-size: 15px;
+                                    }
+                                }
+                            }
+                        }
+
+                        .col-image {
+                            img {
+                                width: 25%;
+                            }
+                        }
+                    }
+                }
+            }
+        }
+
+        .section-design {
+            .container.design {
+                .row-content {
+                    .col-12 {
+                        .col-content {
+                            padding: 15px;
+
+                            ul {
+                                li {
+                                    p {
+                                        width: 125px;
+                                        font-size: 15px;
+                                    }
+                                }
+                            }
+                        }
+
+                        .col-image {
+                            img {
+                                width: 25%;
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+    
+    .about {
+        .container {
+            .hero-section {
+                .hero-image {
+                    width: 100%;
+                }
+            }
+        }
+    }
+}

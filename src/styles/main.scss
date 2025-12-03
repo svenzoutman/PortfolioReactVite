@@ -1,0 +1,93 @@
+@use 'bootstrap/scss/bootstrap';
+@use 'variables';
+@use 'components/menu';
+@use 'components/skillsHome';
+@use 'components/skillsAnimation';
+@use 'components/projectsHome';
+@use 'pages/projects';
+@use 'pages/projectDetail';
+@use 'pages/certificates';
+@use 'pages/about';
+@use 'components/contactForm';
+@use 'components/zoomEffect';
+@use 'media-queries';
+
+
+@font-face {
+    font-family: 'Raleway';
+    src: url('/raleway-regular-webfont.woff2') format('woff2'),
+         url('/raleway-regular-webfont.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Roboto Mono';
+    src: url('/fonts/robotomono-variablefont_wght-webfont.woff') format('woff2'),
+         url('/fonts/robotomono-variablefont_wght-webfont.woff2') format('woff');
+    font-weight: 100 900;
+    font-style: normal;
+}
+  
+  
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+
+#root {
+    margin: 0 auto;
+    max-width: 100%;
+    width: 100%;
+}
+  
+
+/* Algemene styling */
+body {
+  font-family: 'Arial', sans-serif;
+  background-color: var(--color-background);
+  margin: 0;
+  padding: 0;
+}
+
+h1 {
+  font-size: var(--font-size-heading1);
+  margin: 15px 0 10px;
+  color: var(--color-primary);
+  font-family: 'Raleway', sans-serif;
+}
+
+h2 {
+  font-size: var(--font-size-heading2);
+  margin: 15px 0 10px;
+  color: var(--color-primary);
+  font-family: 'Raleway', sans-serif;
+}
+
+h3 {
+  font-size: var(--font-size-heading3);
+  margin: 15px 0 10px;
+  color: var(--color-primary);
+  font-family: 'Raleway', sans-serif;
+}
+  
+h4 {
+  font-size: var(--font-size-heading4);
+  margin: 15px 0 10px;
+  color: var(--color-primary);
+  font-family: 'Raleway', sans-serif;
+}
+    
+p {
+  font-size: var(--font-size-body);
+  margin-bottom: 15px;
+  color: var(--color-text);
+  font-family: 'Roboto Mono', sans-serif;
+}
+  
+.skills-grid-container {
+  width: 100%;
+  overflow: hidden;
+}

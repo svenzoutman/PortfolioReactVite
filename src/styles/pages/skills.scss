@@ -1,0 +1,59 @@
+.section-skills {
+    .container {
+        .col-title {
+            h2 {
+                color: var(--color-text);
+            }
+        }
+    }
+    
+    .section-frontend {
+        .frontend {
+            .row-content {
+                .col-description {
+                    background-color: var(--color-background);
+                    padding: 40px;
+
+                    p {
+                        font-size: 20px;
+                    }
+                }
+            }
+        }
+    }
+
+    .section-backend {
+        .backend {
+            .row-content {
+                .col-description {
+                    background-color: var(--color-background);
+                    padding: 40px;
+
+                    p {
+                        font-size: 20px;
+                    }
+                }
+            }
+        }
+    }
+
+    .section-design {
+        .design {
+            .row-content {
+                .col-12 {
+                    .col-content {
+                        width: 50%;
+                    }
+                    .col-description {
+                        background-color: var(--color-background);
+                        padding: 40px;
+    
+                        p {
+                            font-size: 20px;
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

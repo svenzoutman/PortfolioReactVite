@@ -1,0 +1,147 @@
+/* Hamburger Icon (Mobiel) */
+.hamburger-navbar {
+  height: 50px;
+  top: 0;
+  position: sticky;
+  z-index: 999;
+  background-color: var(--color-background);
+
+  .hamburger {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 30px;
+    height: 25px;
+    cursor: pointer;
+    z-index: 1000;
+    position: fixed;
+    top: 15px;
+    left: 15px;
+    color: var(--color-border);
+  
+    .hamburger-bar {
+      width: 100%;
+      height: 4px;
+      background-color: #333;
+      border-radius: 4px;
+      color: var(--color-border);
+    }
+}
+}
+  
+/* Side Menu (Mobiel) */
+.side-menu {
+    position: fixed;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background-color: var(--color-primary);
+    color: var(--color-text);
+    z-index: 999;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    transition: left 0.3s ease-in-out;
+  
+    &.open {
+      left: 0;
+    }
+  
+    .close-menu {
+      position: absolute;
+      top: 15px;
+      right: 15px;
+      font-size: 24px;
+      color: var(--color-text);
+      background: none;
+      border: none;
+      cursor: pointer;
+    }
+  
+    .menu-links {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      text-align: center;
+  
+      li {
+        margin: 20px 0;
+  
+        a {
+          text-decoration: none;
+          color: var(--color-text);
+          font-size: var(--font-size-menu);
+          transition: color 0.2s;
+  
+          &:hover {
+            color: var(--color-primary);
+          }
+        }
+      }
+    }
+}
+  
+/* Desktop Navbar */
+.desktop-navbar {
+    display: none; /* Verborgen op kleine schermen */
+    background-color: var(--color-background);
+    padding: 10px 20px;
+  
+    .container {
+      justify-content: space-between;
+      display: flex;
+      padding: 0;
+      
+      ul {
+        list-style: none;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin: 0;
+        padding: 0;
+    
+        li {
+          margin: 0 15px;
+    
+          a {
+            text-decoration: none;
+            color: var(--color-text);
+            font-size: var(--font-size-menu);
+            transition: color 0.2s;
+    
+            &:hover {
+              color: var(--color-primary);
+            }
+
+            img {
+              width: 50px;
+              height: 50px;
+            }
+          }
+        }
+      }
+    }
+}
+  
+/* Responsiviteit */
+@media (min-width: 768px) {
+    /* Verberg hamburger menu op desktop */
+    .hamburger-navbar {
+      height: 0px;
+
+      .hamburger {
+        display: none;
+      }
+    }
+  
+    .side-menu {
+      display: none;
+    }
+  
+    /* Toon desktop navbar */
+    .desktop-navbar {
+      display: flex;
+    }
+}
